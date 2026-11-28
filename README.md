@@ -2,6 +2,7 @@
 StrideLab is a web app I built that creates personalized training plans for track and field athletes. It uses Firebase for user accounts and OpenAI's GPT to generate detailed, structured workouts based on the athlete's info.
 
 Athletes can pick their events, training goals, which days they’re available, and whether they want weight training included. The GPT returns a clean JSON object with warmups, workouts, and cooldowns — all based on real track and field logic (not random sets or reps). There’s also a separate weight plan if selected.
+During onboarding, the selected events, available days, and goals are saved to the user's Firestore record with the onboarding-complete status. After that write, the app navigates to the dashboard.
 
 Everything is built with React and hosted on Firebase. It works fully in the browser — no subscriptions, no locked features.
 
